@@ -161,3 +161,4 @@ docker push ghcr.io/<github-username>/visionlab:latest
 - **Sidebar & Image Upload**: Displays file validation, dimensions, format, and size metrics.
 - **GrabCut Background Removal**: Side-by-side original image and checkerboard transparent preview with PNG download.
 - **Denoising & Enhancement Comparison**: Real-time parameter tuning with JSON parameter log.
+"# visionlab" 
